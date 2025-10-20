@@ -1,16 +1,19 @@
-## Hi there 👋
+## Merhaba 👋
 
 <!--
-**MuhammedHamzatkt/MuhammedHamzatkt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ben Muhammed Hamza Tokat C++ , Java , HTML ve CSS ile ilgileniyorum Almanyada Ausbidung yapmak ve bu süreçte 
+CV'm için gönüllü projelerde yer almak istiyorum
+Gönüllü projelerde teknik destek sağlamak ve 
+kendimi geliştirmek amacıyla katkıda bulunmak istiyorum
 
-Here are some ideas to get you started:
+## YETENEKLERİM
+- Programlama Dilleri : C++ , Java , HTML ,CSS
+- Basit web geliştirme
+- Phyton ile küçük otomasyonlar
+- Veri analizi ve görselleştirme(temel seviyede)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+
+## İletişim
+E-posta : m.hamza.2004tkt@gmail.com
+
 -->
